@@ -1,0 +1,9 @@
+version,step,selected,train_sharpe,train_return,test_sharpe,test_return,test_max_dd
+v1,0. as written,"long-only, z>2, lag 5",0.906133,1.17367,0.0496406,-0.0515542,-0.352876
+v1,1. lag direction fixed,"long-only, z>0.5, lag 3",0.802321,3.12876,0.455426,0.449621,-0.391462
+v1,"2. + costs on turnover, not every day held","long-only, z>0.5, lag 3",0.825151,3.34243,0.471417,0.486244,-0.389698
+v1,3. + lag >= 1 (causal execution),"long-only, z>0.5, lag 3",0.825151,3.34243,0.471417,0.486244,-0.389698
+v2,0. as written,"long/short, |z|>1, lag 0",0.747865,0.249452,0.244524,0.0378149,-0.070689
+v2,1. volatility estimate excludes the traded return,"long/short, |z|>1, lag 0",0.696505,0.259054,0.300252,0.0521034,-0.068711
+v2,2. + lag direction fixed,"long-only, |z|>2, lag 1",0.895596,0.161425,-0.126589,-0.0140528,-0.0648751
+v2,3. + lag >= 1 (causal execution),"long-only, |z|>2, lag 1",0.895596,0.161425,-0.126589,-0.0140528,-0.0648751

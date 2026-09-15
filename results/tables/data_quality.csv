@@ -1,0 +1,13 @@
+check,value
+hourly rows in file,96432
+hourly rows with a temperature,92928
+first temperature reading,2015-01-01 00:00:00
+last temperature reading,2025-08-10 23:00:00
+calendar days in record,3875
+days with 0 readings,0
+days with < 18 readings (treated as missing),0
+trading days in panel,2667
+trading days with no HDD z-score (strategy flat),11
+panel start,2015-01-02
+panel end,2025-08-08
+NG=F daily moves larger than 15%,15

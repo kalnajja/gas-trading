@@ -1,0 +1,7 @@
+version,quantity,saved_original,reproduced
+v1,best train Sharpe,0.906133,0.906133
+v2,best train Sharpe,0.747865,0.747865
+v1,test total return (from saved equity curve),-0.051554,-0.0515542
+v1,artificial equity jump at 2022-01-03 in saved chart,-0.539948,
+v2,test total return (from saved equity curve),0.0378147,0.0378149
+v2,artificial equity jump at 2022-01-03 in saved chart,-0.199649,

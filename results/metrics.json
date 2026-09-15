@@ -1,0 +1,338 @@
+{
+  "selected_config": {
+    "z_threshold": 2.0,
+    "long_short": false,
+    "lag": 1,
+    "heating_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "target_vol": 0.1,
+    "vol_lookback": 20,
+    "max_leverage": 1.5,
+    "cost_bps": 2.0,
+    "label": "long-only, |z|>2, lag 1"
+  },
+  "holdout": {
+    "train": {
+      "strategy": {
+        "start": "2015-01-02",
+        "end": "2021-12-31",
+        "days": 1761,
+        "total_return": 0.16142460562470928,
+        "cagr": 0.021645552062496742,
+        "ann_vol": 0.02432943984410952,
+        "sharpe": 0.8922761093141696,
+        "max_drawdown": -0.03063066721560259,
+        "exposure": 0.0380465644520159,
+        "entries": 35.0,
+        "hit_rate": 0.582089552238806
+      },
+      "buy_and_hold": {
+        "start": "2015-01-02",
+        "end": "2021-12-31",
+        "days": 1761,
+        "total_return": 0.29110418830044926,
+        "cagr": 0.03723847338383468,
+        "ann_vol": 0.510848792741574,
+        "sharpe": 0.32533456481678463,
+        "max_drawdown": -0.6936117428157946,
+        "exposure": NaN,
+        "entries": NaN,
+        "hit_rate": NaN
+      },
+      "buy_and_hold_vol_matched": {
+        "start": "2015-01-02",
+        "end": "2021-12-31",
+        "days": 1761,
+        "total_return": 0.054688321680407714,
+        "cagr": 0.007648530438346901,
+        "ann_vol": 0.024329439844109523,
+        "sharpe": 0.3253345648167846,
+        "max_drawdown": -0.044889285330192874,
+        "exposure": NaN,
+        "entries": NaN,
+        "hit_rate": NaN
+      }
+    },
+    "test": {
+      "strategy": {
+        "start": "2022-01-03",
+        "end": "2025-08-08",
+        "days": 906,
+        "total_return": -0.014052784870949853,
+        "cagr": -0.003928708226754174,
+        "ann_vol": 0.028017463063200673,
+        "sharpe": -0.1264489016194664,
+        "max_drawdown": -0.06487509703723959,
+        "exposure": 0.04415011037527594,
+        "entries": 20.0,
+        "hit_rate": 0.525
+      },
+      "buy_and_hold": {
+        "start": "2022-01-03",
+        "end": "2025-08-08",
+        "days": 906,
+        "total_return": -0.19839142091152773,
+        "cagr": -0.059654300197825916,
+        "ann_vol": 0.819302048100757,
+        "sharpe": 0.32678985431727736,
+        "max_drawdown": -0.837293388429752,
+        "exposure": NaN,
+        "entries": NaN,
+        "hit_rate": NaN
+      },
+      "buy_and_hold_vol_matched": {
+        "start": "2022-01-03",
+        "end": "2025-08-08",
+        "days": 906,
+        "total_return": 0.03201035804719732,
+        "cagr": 0.008802526725524507,
+        "ann_vol": 0.028017463063200673,
+        "sharpe": 0.3267898543172772,
+        "max_drawdown": -0.04652082284460113,
+        "exposure": NaN,
+        "entries": NaN,
+        "hit_rate": NaN
+      }
+    }
+  },
+  "significance": {
+    "train_probabilistic_sharpe": 0.9982983578755833,
+    "train_deflated_sharpe": {
+      "n_trials": 24,
+      "hurdle_sharpe_annual": 0.5465517833782959,
+      "deflated_sharpe_prob": 0.8717669295255824
+    },
+    "test_probabilistic_sharpe": 0.40411813876026226,
+    "test_bootstrap_sharpe_ci95": [
+      -1.1284656183549984,
+      1.0730405823904283
+    ],
+    "test_bootstrap_p_sharpe_le_0": 0.5816,
+    "test_placebo": {
+      "actual_test_sharpe": -0.1264489016194664,
+      "placebo_median": 0.04684749260630804,
+      "placebo_p95": 0.854643306728008,
+      "p_value": 0.6123876123876124,
+      "n": 1000
+    },
+    "grid_train_test_sharpe_rank_corr": 0.22
+  },
+  "walk_forward": {
+    "strategy": {
+      "start": "2018-01-02",
+      "end": "2025-08-08",
+      "days": 1914,
+      "total_return": 0.09637194497736368,
+      "cagr": 0.012187376169368047,
+      "ann_vol": 0.028388682921735974,
+      "sharpe": 0.44084696087220326,
+      "max_drawdown": -0.06487509703723937,
+      "exposure": 0.0438871473354232,
+      "entries": 42,
+      "hit_rate": 0.5476190476190477
+    },
+    "buy_and_hold": {
+      "start": "2018-01-02",
+      "end": "2025-08-08",
+      "days": 1914,
+      "total_return": 0.0125296308838454,
+      "cagr": 0.001640764504878156,
+      "ann_vol": 0.6917571165128862,
+      "sharpe": 0.34310972805617884,
+      "max_drawdown": -0.837293388429752
+    },
+    "buy_and_hold_vol_matched": {
+      "start": "2018-01-02",
+      "end": "2025-08-08",
+      "days": 1914,
+      "total_return": 0.07349916909062215,
+      "cagr": 0.00938163294930261,
+      "ann_vol": 0.028388682921735974,
+      "sharpe": 0.34310972805617895,
+      "max_drawdown": -0.05567940057676768
+    },
+    "probabilistic_sharpe": 0.896724237128952,
+    "bootstrap_sharpe_ci95": [
+      -0.444935131455317,
+      1.2053945148602208
+    ],
+    "total_return_ex_best_5_days": -0.0017591790508357796,
+    "total_return_ex_best_10_days": -0.05969214944603607,
+    "return_by_subperiod": {
+      "2018-2021": 0.11199862239466851,
+      "2022-2025": -0.014052784870949853
+    }
+  },
+  "cost_sensitivity": [
+    {
+      "cost_bps": 0,
+      "test_sharpe": -0.11610480832626674,
+      "test_return": -0.013013795124785066,
+      "test_max_dd": -0.06456013404315764
+    },
+    {
+      "cost_bps": 2,
+      "test_sharpe": -0.1264489016194664,
+      "test_return": -0.014052784870949853,
+      "test_max_dd": -0.06487509703723959
+    },
+    {
+      "cost_bps": 5,
+      "test_sharpe": -0.14193265647153303,
+      "test_return": -0.015609273108216692,
+      "test_max_dd": -0.06534736230222915
+    },
+    {
+      "cost_bps": 10,
+      "test_sharpe": -0.1676505382463498,
+      "test_return": -0.01819810533052557,
+      "test_max_dd": -0.06613399335643111
+    },
+    {
+      "cost_bps": 20,
+      "test_sharpe": -0.21874165966995895,
+      "test_return": -0.02335589868827148,
+      "test_max_dd": -0.06770546546616041
+    }
+  ],
+  "legacy": {
+    "reproduction": [
+      {
+        "version": "v1",
+        "quantity": "best train Sharpe",
+        "saved_original": 0.9061325873471976,
+        "reproduced": 0.9061326860135833
+      },
+      {
+        "version": "v2",
+        "quantity": "best train Sharpe",
+        "saved_original": 0.7478646028534642,
+        "reproduced": 0.7478652083773885
+      },
+      {
+        "version": "v1",
+        "quantity": "test total return (from saved equity curve)",
+        "saved_original": -0.051553967442857784,
+        "reproduced": -0.05155419674273343
+      },
+      {
+        "version": "v1",
+        "quantity": "artificial equity jump at 2022-01-03 in saved chart",
+        "saved_original": -0.5399484024133163,
+        "reproduced": NaN
+      },
+      {
+        "version": "v2",
+        "quantity": "test total return (from saved equity curve)",
+        "saved_original": 0.037814709311149164,
+        "reproduced": 0.03781486418825497
+      },
+      {
+        "version": "v2",
+        "quantity": "artificial equity jump at 2022-01-03 in saved chart",
+        "saved_original": -0.19964929937358533,
+        "reproduced": NaN
+      }
+    ],
+    "ablation": [
+      {
+        "version": "v1",
+        "step": "0. as written",
+        "selected": "long-only, z>2, lag 5",
+        "train_sharpe": 0.9061326860135833,
+        "train_return": 1.1736693764352824,
+        "test_sharpe": 0.04964055748696068,
+        "test_return": -0.05155419674273343,
+        "test_max_dd": -0.3528756605845318
+      },
+      {
+        "version": "v1",
+        "step": "1. lag direction fixed",
+        "selected": "long-only, z>0.5, lag 3",
+        "train_sharpe": 0.802320700327259,
+        "train_return": 3.1287649591237,
+        "test_sharpe": 0.45542560755388456,
+        "test_return": 0.4496207063890747,
+        "test_max_dd": -0.39146223442064376
+      },
+      {
+        "version": "v1",
+        "step": "2. + costs on turnover, not every day held",
+        "selected": "long-only, z>0.5, lag 3",
+        "train_sharpe": 0.8251508491260645,
+        "train_return": 3.342428410251065,
+        "test_sharpe": 0.471416579185581,
+        "test_return": 0.4862442270910188,
+        "test_max_dd": -0.3896978642210307
+      },
+      {
+        "version": "v1",
+        "step": "3. + lag >= 1 (causal execution)",
+        "selected": "long-only, z>0.5, lag 3",
+        "train_sharpe": 0.8251508491260645,
+        "train_return": 3.342428410251065,
+        "test_sharpe": 0.471416579185581,
+        "test_return": 0.4862442270910188,
+        "test_max_dd": -0.3896978642210307
+      },
+      {
+        "version": "v2",
+        "step": "0. as written",
+        "selected": "long/short, |z|>1, lag 0",
+        "train_sharpe": 0.7478652083773885,
+        "train_return": 0.24945249012368986,
+        "test_sharpe": 0.24452353168590907,
+        "test_return": 0.03781486418825497,
+        "test_max_dd": -0.0706890391713304
+      },
+      {
+        "version": "v2",
+        "step": "1. volatility estimate excludes the traded return",
+        "selected": "long/short, |z|>1, lag 0",
+        "train_sharpe": 0.6965047017339707,
+        "train_return": 0.2590539695925418,
+        "test_sharpe": 0.30025167806269437,
+        "test_return": 0.052103429294849235,
+        "test_max_dd": -0.06871097323441921
+      },
+      {
+        "version": "v2",
+        "step": "2. + lag direction fixed",
+        "selected": "long-only, |z|>2, lag 1",
+        "train_sharpe": 0.8955958901466402,
+        "train_return": 0.16142460562470928,
+        "test_sharpe": -0.12658862860517076,
+        "test_return": -0.014052784870949853,
+        "test_max_dd": -0.06487509703723959
+      },
+      {
+        "version": "v2",
+        "step": "3. + lag >= 1 (causal execution)",
+        "selected": "long-only, |z|>2, lag 1",
+        "train_sharpe": 0.8955958901466402,
+        "train_return": 0.16142460562470928,
+        "test_sharpe": -0.12658862860517076,
+        "test_return": -0.014052784870949853,
+        "test_max_dd": -0.06487509703723959
+      }
+    ],
+    "v1_corrected_placebo": {
+      "config": "long-only, z>0.5, lag 3",
+      "actual_test_sharpe": 0.471155478872455,
+      "placebo_median": 0.18154098997990337,
+      "p_value": 0.22577422577422576,
+      "n": 1000
+    }
+  },
+  "data": {
+    "panel_start": "2015-01-02",
+    "panel_end": "2025-08-08",
+    "test_days": 906
+  }
+}

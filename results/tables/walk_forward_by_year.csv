@@ -1,0 +1,9 @@
+year,selected,long_short,z_threshold,lag,history_sharpe,oos_return,oos_sharpe,market_return
+2018,"long-only, |z|>2, lag 1",False,2,1,0.875257,0.0851337,1.85706,-0.0044023
+2019,"long-only, |z|>2, lag 1",False,2,1,1.19006,0.0324153,1.57288,-0.255442
+2020,"long-only, |z|>2, lag 1",False,2,1,1.24597,-0.0201725,-1.08043,0.15989
+2021,"long-only, |z|>2, lag 1",False,2,1,0.941898,0.0130174,0.574783,0.469082
+2022,"long-only, |z|>2, lag 1",False,2,1,0.892276,-0.0106983,-0.354547,0.199732
+2023,"long-only, |z|>2, lag 1",False,2,1,0.708329,0.0423491,1.58052,-0.438212
+2024,"long-only, |z|>2, lag 1",False,2,1,0.810335,-0.0455496,-1.30898,0.445107
+2025,"long-only, |z|>2, lag 1",False,2,1,0.521448,0.00174775,0.457087,-0.176989
