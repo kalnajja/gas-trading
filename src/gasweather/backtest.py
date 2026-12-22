@@ -1,13 +1,12 @@
 """Signal, position sizing, and P&L.
 
-Timing, stated once and enforced here:
+Timing:
 
     weather day s  --lag-->  position set at close of trading day t = s + lag
                              held over day t+1, earning ret(t+1)
 
 P&L is indexed by the day the return is *realised*, so `pnl[t] = held[t] * ret[t]`
-with `held[t] = position[t-1]`. A position can never be paid a return that
-happened before it existed.
+with `held[t] = position[t-1]`. A position is never paid a return from before it was opened.
 """
 from __future__ import annotations
 

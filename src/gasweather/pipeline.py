@@ -1,4 +1,4 @@
-"""End-to-end research run: every table, figure and number quoted in the README comes from here."""
+"""Runs the full study and writes all tables, figures and results/metrics.json."""
 from __future__ import annotations
 
 import json

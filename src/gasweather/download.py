@@ -1,4 +1,4 @@
-"""Refresh the raw data snapshots in data/raw/. Not needed to reproduce the results — both files are committed."""
+"""Refresh the raw data snapshots in data/raw/. Not needed to reproduce the results, since both files are committed."""
 from __future__ import annotations
 
 import time

@@ -66,7 +66,7 @@ def load_panel(weather_csv: Path = C.WEATHER_CSV, prices_csv: Path = C.PRICES_CS
 
 
 def data_quality(hourly: pd.DataFrame, panel: pd.DataFrame) -> pd.DataFrame:
-    """Coverage numbers worth knowing before trusting any result."""
+    """Data coverage summary."""
     temps = hourly.set_index("DateTime")[C.TEMP_COL]
     per_day = temps.resample("D").count()
     last_obs = temps.last_valid_index()

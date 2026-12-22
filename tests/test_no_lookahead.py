@@ -1,4 +1,4 @@
-"""The properties that the original v1/v2 code violated. If any of these fail, results are not trustworthy."""
+"""Look-ahead and timing tests for the errors found in the v1/v2 code."""
 from dataclasses import replace
 
 import numpy as np
@@ -60,7 +60,7 @@ def test_same_day_execution_is_rejected():
 
 
 def test_engine_cannot_profit_from_a_world_where_returns_follow_future_weather():
-    """Returns are +1% when the weather two days AHEAD is cold (and zero-mean overall). Only look-ahead can exploit it.
+    """Returns are +1% when the weather two days AHEAD is cold (and zero-mean overall). A strategy can only profit here by looking ahead.
 
     The original v1 alignment, `signal * ret1.shift(lag)`, harvests it perfectly; the engine finds nothing.
     """

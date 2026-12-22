@@ -1,4 +1,4 @@
-"""Parameter search, holdout, walk-forward, and the diagnostics that test whether any edge is real."""
+"""Parameter search, holdout, walk-forward, and significance diagnostics."""
 from __future__ import annotations
 
 from dataclasses import asdict, replace

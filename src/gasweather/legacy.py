@@ -1,9 +1,7 @@
-"""Reproduce the v1 and v2 backtests exactly as originally written, then remove their bugs one at a time.
+"""Re-implementations of the v1 and v2 backtests, and a bug-by-bug comparison.
 
-The original scripts are preserved unmodified in legacy/. The functions below are line-for-line
-equivalents that read the committed data snapshot instead of calling yfinance (whose MultiIndex
-columns now crash v2). `reproduce_saved_outputs` checks that they regenerate the numbers saved in
-legacy/outputs/, so every later comparison starts from what the original code actually produced.
+The original scripts are in legacy/. These versions read the committed data snapshot instead of
+calling yfinance (which now crashes v2). `reproduce_saved_outputs` checks they match legacy/outputs/.
 """
 from __future__ import annotations
 

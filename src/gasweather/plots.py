@@ -1,4 +1,4 @@
-"""Figures for the README. One visual system: blue = strategy, orange = benchmark / original code."""
+"""Figures for the README (blue = strategy, orange = benchmark or original code)."""
 from __future__ import annotations
 
 from pathlib import Path

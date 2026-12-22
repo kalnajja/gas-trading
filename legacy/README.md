@@ -1,6 +1,6 @@
 # Legacy versions (v0–v2)
 
-The original scripts, preserved **exactly as written** so the project's progression is visible. They aren't used by the current code and aren't expected to run unmodified (v2 crashes with current yfinance). See [`docs/AUDIT.md`](../docs/AUDIT.md) for what's wrong with each and [`src/gasweather/legacy.py`](../src/gasweather/legacy.py) for faithful re-implementations that reproduce their saved outputs.
+The original scripts, kept as written. They aren't used by the current code, and v2 no longer runs with current yfinance. See [`docs/AUDIT.md`](../docs/AUDIT.md) for the problems in each and [`src/gasweather/legacy.py`](../src/gasweather/legacy.py) for re-implementations that reproduce their saved outputs.
 
 | Version | Files | Idea | Saved headline | Main problems |
 |---|---|---|---|---|
@@ -9,6 +9,6 @@ The original scripts, preserved **exactly as written** so the project's progress
 | **v2** | `v2_hdd_ng_backtest.py` | + 10% volatility target, long/short, Oct–Mar only | Train Sharpe 0.75, test +3.8% (long/short, z > 1, lag 0) | Same look-ahead in the search; vol window includes traded return; lag 0 not implementable |
 | helper | `CSVGetter.py` | ECCC hourly weather downloader | — | Requested future months (empty rows) |
 
-`outputs/` holds the CSVs and charts these scripts produced in August 2025, unmodified.
+`outputs/` holds the CSVs and charts these scripts produced in August 2025.
 
 The current version (v3) is the package in [`src/gasweather/`](../src/gasweather/).
