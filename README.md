@@ -39,7 +39,7 @@ More detail in [`data/README.md`](data/README.md).
 
 **Signal.** Daily mean temperature from hourly readings, then
 
-$$\mathrm{HDD}_d = \max(0,\ 18^\circ\mathrm{C} - \bar T_d), \qquad z_d = \frac{\mathrm{HDD}_d - \operatorname{mean}(\mathrm{HDD}_{d-29..d})}{\operatorname{sd}(\mathrm{HDD}_{d-29..d})}$$
+$$\mathrm{HDD}_d = \max(0,\ 18^\circ\mathrm{C} - \bar T_d), \qquad z_d = \frac{\mathrm{HDD}_d - \mathrm{mean}(\mathrm{HDD}_{d-29..d})}{\mathrm{sd}(\mathrm{HDD}_{d-29..d})}$$
 
 In the heating season (Oct–Mar), the position is +1 when z > θ, and −1 when z < −θ for the long/short version. Otherwise it is 0.
 
