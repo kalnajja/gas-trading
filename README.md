@@ -5,7 +5,7 @@ Does unusually cold weather predict Henry Hub natural gas futures (NG=F) returns
 **Short answer: no.** The signal shows no real edge out of sample.
 
 [![tests](https://github.com/kalnajja/gas-trading/actions/workflows/tests.yml/badge.svg)](https://github.com/kalnajja/gas-trading/actions/workflows/tests.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 
 ## Summary
@@ -137,7 +137,7 @@ Full details are in [`docs/AUDIT.md`](docs/AUDIT.md).
 
 ## Run it
 
-Python 3.9+. Runs offline from the committed data in about 15 seconds.
+Python 3.10+. Runs offline from the committed data in about 15 seconds.
 
 ```bash
 git clone https://github.com/kalnajja/gas-trading.git
